@@ -1,5 +1,3 @@
-## Hi there 👋
-
 # Hi there 👋, I'm Ismet!
 
 I'm an **18-year-old Software Development student** at **Noorderpoort**, currently on the path to becoming a **Full Stack Developer**.
