@@ -1,6 +1,6 @@
 # Hi there 👋, I'm Ismet!
 
-I'm an **18-year-old Software Development student** at **Noorderpoort**, currently on the path to becoming a **Full Stack Developer**.
+I'm an **19-year-old Software Development student** at **Noorderpoort**, currently on the path to becoming a **Full Stack Developer**.
 
 💻 I’m passionate about web development, learning new technologies, and building real-world projects.  
 📚 Currently improving my skills in **PHP, JavaScript, MySQL, HTML/CSS**, and modern full stack practices.  
